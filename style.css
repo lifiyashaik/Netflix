@@ -1,0 +1,69 @@
+body{
+    background-image: url("./netflix.jpg");
+    
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: white;
+}
+header h1{
+    color: red;
+    padding-left: 3em;
+}
+.co{
+    color: white;
+}
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+.hero{
+    padding: 1.5em;
+    padding-bottom: 4em;
+    background-color: rgba(0, 0, 0, 0.76);
+    color: white;
+}
+.hero form{
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    /* align-items: center; */
+    gap: 1em;
+    /* padding: 1em; */
+    margin-bottom: 1em;
+}
+form input{
+    width: 250px;
+    height: 2em;
+    background-color: rgba(0, 0, 0, 0.219);
+    border: 0.6px solid white;
+    padding: 10px;
+}
+form h6{
+    text-align: center;
+    padding: 0;
+    margin: 0;
+}
+#sign{
+    background-color: red;
+    color: white;
+    height: 2.5em;
+    width: 260px;
+   
+}
+form p,a{
+    text-align: center;
+}
+#code{
+    background-color: rgba(0, 0, 0, 0.916);
+    color: white;
+    height: 2.5em;
+    width: 260px;
+}
+.two{
+    font-weight: 100;
+    gap: 2px;
+}
+
+
